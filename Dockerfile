@@ -5,6 +5,9 @@ COPY requirements.txt /usr/local/src
 RUN set -eux ; \
     apt-get update ; \
     apt-get -y upgrade ; \
+    apt-get -y install --no-install-recommends \
+        libatomic1 \
+    ; \
     rm -rf /var/lib/apt/lists/* ; \
     pip3 install --root-user-action=ignore -r /usr/local/src/requirements.txt ; \
     playwright install-deps ; \
