@@ -18,7 +18,7 @@ RUN set -eux ; \
     groupadd kruoka ; \
     useradd -d /home/kruoka -k /dev/null -m -s /bin/false -g kruoka kruoka
 
-COPY kruoka.py /usr/local/lib/python3.14/site-packages/
+COPY kruoka.py /usr/local/lib/python3.15/site-packages/
 
 USER kruoka
 
